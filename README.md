@@ -1,83 +1,43 @@
-# 🏋️‍♂️ Serverless Fitness Logger
+# Serverless Fitness Logger
 
-A modern, serverless fitness tracking web application built with AWS services. Track your workouts, view progress charts, and manage your fitness journey - all running on AWS free tier!
+Track workouts, view history, and see progress charts. Built with a serverless AWS stack.
 
-## 🚀 Features
+## Features
+- Log workouts with sets, reps, and weight
+- Workout history and progress pages
+- Responsive UI
+- Serverless backend on AWS
 
-- **Workout Logging**: Log exercises with sets, reps, and weights
-- **Progress Tracking**: Visual charts showing weight progression and workout volume
-- **Workout History**: View and filter past workouts
-- **Responsive Design**: Works on desktop and mobile devices
-- **Serverless Architecture**: No servers to manage, scales automatically
+## Tech
+- Frontend: HTML, CSS, JavaScript
+- Backend: AWS Lambda (Python)
+- Database: DynamoDB
+- API: API Gateway
+- Hosting: S3
+- Infrastructure: CloudFormation
 
-## 🏗️ Architecture
+## Project structure
+- `frontend/` static site
+- `backend/` Lambda functions
+- `infrastructure/` CloudFormation template
+- `docs/` setup and deployment guides
+- `screenshots/` UI and AWS console images
 
-- **Frontend**: HTML, CSS, JavaScript hosted on Amazon S3
-- **Backend**: AWS Lambda functions (Python 3.12)
-- **Database**: Amazon DynamoDB
-- **API**: Amazon API Gateway
-- **Monitoring**: Amazon CloudWatch
+## Quick start (local)
+1. Set your API endpoint in `frontend/aws-config.js`.
+2. Open `frontend/index.html` in a browser.
 
-## 🛠️ Technologies Used
+Optional: serve locally
+- `python -m http.server` inside `frontend/`
 
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+), Chart.js
-- **Backend**: Python 3.12, AWS Lambda
-- **Database**: Amazon DynamoDB
-- **Infrastructure**: AWS (S3, API Gateway, Lambda, DynamoDB, IAM, CloudWatch)
+## Deployment (AWS)
+1. Use `infrastructure/cloudformation-template.yaml` to create AWS resources.
+2. Follow `docs/deployment-guide.md`.
+3. Update `frontend/aws-config.js` with your API Gateway URL and region.
+4. Upload the `frontend/` folder to S3 static hosting.
 
-## 📱 Screenshots
+## Notes
+- Keep `.env` and AWS credentials out of git.
 
-![Home Page](screenshots/home-page1.png)
-![History Page](screenshots/history-page.png)
-![Progress Page](screenshots/progress-page.png)
-
-## 🚀 Deployment
-
-See [deployment-guide.md](docs/deployment-guide.md) for detailed setup instructions.
-
-## 📊 Architecture Diagram
-
-![Architecture](docs/architecture-diagram.jpg)
-
-## 🖥️ AWS Console Screenshots
-
-### DynamoDB Configuration
-![DynamoDB Table](screenshots/aws-console/dynamodb-table.png)
-![DynamoDB Data](screenshots/aws-console/dynamodb-items.png)
-
-### Lambda Functions
-![Lambda Functions](screenshots/aws-console/lambda-functions-list.png)
-![Lambda Code](screenshots/aws-console/lambda-function-code.png)
-
-### API Gateway Setup
-![API Gateway](screenshots/aws-console/api-gateway-overview.png)
-![API Methods](screenshots/aws-console/api-gateway-methods.png)
-
-### S3 Hosting
-![S3 Bucket](screenshots/aws-console/s3-bucket-overview.png)
-![Website Hosting](screenshots/aws-console/s3-website-hosting.png)
-
-### Monitoring
-![CloudWatch Logs](screenshots/aws-console/cloudwatch-logs.png)
-
-## 💰 Cost
-
-This application runs entirely within AWS free tier limits:
-- Lambda: 1M requests/month
-- DynamoDB: 25GB storage
-- API Gateway: 1M requests/month
-- S3: 5GB storage
-
-## 🔗 Live Demo
-
-[Live Application](http://fitness-logger-faizal07.s3-website.ap-south-1.amazonaws.com)
-
-## 👨‍💻 Author
-
-**Faizal Shaikh**
-- GitHub: [@faizdev07](https://github.com/faizdev07)
-- LinkedIn: [Faizal Shaikh](https://www.linkedin.com/in/faizalshaikh-pro)
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+## Author
+Om Srivastava
