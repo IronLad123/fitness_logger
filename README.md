@@ -41,3 +41,4 @@ Optional: serve locally
 
 ## Author
 Om Srivastava
+# fitness_logger
